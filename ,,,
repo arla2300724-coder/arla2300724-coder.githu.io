@@ -1,0 +1,11 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My DevOps Site</title>
+</head>
+<body>
+  <h1>Hello from DevOps! 🚀</h1>
+  <p>This site auto-deploys when I push code.</p>
+</body>
+</html>
